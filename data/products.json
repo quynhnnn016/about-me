@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hp_chromebook_11a_na0002mu",
+    "name": "HP Chromebook 11A-NA0002MU",
+    "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/t/e/text_ng_n_26__1_2.png",
+    "price": 22990000
+  },
+  {
+    "id": "lenovo_ideapad_slim_3",
+    "name": "Lenovo Ideapad Slim 3",
+    "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/t/e/text_ng_n_6__2_225.png",
+    "price": 36289000
+  },
+  {
+    "id": "dell_g15_5520",
+    "name": "Dell G15-5520 (D560822WIN9B) Laptop",
+    "image": "https://cdn2.cellphones.com.vn/x/media/catalog/product/l/a/laptop-dell-gaming-g15-5520_2.png",
+    "price": 78500000
+  },
+  {
+    "id": "asus_tuf_gaming_f15_fx506hf_hn014w",
+    "name": "ASUS TUF Gaming F15 FX506HF-HN014W",
+    "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/t/e/text_ng_n_5__9_130.png",
+    "price": 64990000
+  },
+  {
+    "id": "apple_macbook_air_m2_mlxy3hna",
+    "name": "Apple MacBook Air M2 MLXY3HN/A Ultrabook",
+    "image": "https://cdn2.fptshop.com.vn/unsafe/828x0/filters:format(webp):quality(75)/2022_6_9_637903794789323641_Macbook%20Air%20M2%20-3.jpg",
+    "price": 92990000
+  },
+  {
+    "id": "hp_15s_eq2144au",
+    "name": "HP 15s-eq2144AU (50M63PA) Laptop",
+    "image": "https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c08000128.png",
+    "price": 36499000
+  },
+  {
+    "id": "lenovo_ideapad_gaming_3_15ach6",
+    "name": "Lenovo Ideapad Gaming 3 15ACH6",
+    "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/t/e/text_ng_n_6__2_225.png",
+    "price": 72990000
+  },
+  {
+    "id": "acer_aspire_3_a315_510p",
+    "name": "Acer Aspire 3 A315-510P",
+    "image": "https://cdn.moglix.com/p/5jYWVlMJdtCN7-xxlarge.jpg",
+    "price": 35199000
+  }
+]
